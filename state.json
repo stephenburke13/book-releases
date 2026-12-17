@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "run_counter": 187,
+  "run_counter": 188,
   "last_run": {
-    "run": 187,
-    "at": "2026-12-16T21:27:06.755Z",
+    "run": 188,
+    "at": "2026-12-17T18:07:35.361Z",
     "sources_ok": {
       "googlebooks": false
     }
@@ -11,7 +11,7 @@
   "authors_seeded": {
     "sanderson": {
       "sources": [],
-      "run": 187
+      "run": 188
     }
   },
   "works": {}
